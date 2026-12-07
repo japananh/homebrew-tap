@@ -15,19 +15,19 @@ cask "aimonitor" do
         must_succeed: false
   end
 
-  version "1.1.67"
+  version "1.1.68"
 
   on_macos do
-    sha256 "a6eff3e17f1f4b5d98c9766490c4111546be4453d8badc9c3e989d13005e811c"
+    sha256 "09c9c6e2644d30ac101cc15b5a7bb6b2ac7921f886534c0e5505e8b82e58bf05"
     url "https://github.com/japananh/aimonitor/releases/download/v#{version}/aimonitor_#{version}_darwin_universal.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "f0a9a22f6ac3d7c0f784982afebf026a131f64f21ca1647df4fedcff2159ba4d"
+      sha256 "dc74af387d9fbe1ea98de6cf85443f9b7efc0cf040f210bda0ed4a553d84422f"
       url "https://github.com/japananh/aimonitor/releases/download/v#{version}/aimonitor_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b28d648a848b849a647f64264ecf35e7d0c62c60c5394e54dbb505677a6be5ea"
+      sha256 "fe8d68a2fb651852a9ef99258c0dcd48bb80e34997039660bac70a510a96e5ab"
       url "https://github.com/japananh/aimonitor/releases/download/v#{version}/aimonitor_#{version}_linux_amd64.tar.gz"
     end
   end
